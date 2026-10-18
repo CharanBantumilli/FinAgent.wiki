@@ -1,2 +1,0 @@
-[README](README.md)
-[SETUP](SETUP.md)
